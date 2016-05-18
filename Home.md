@@ -4,6 +4,7 @@
 A `.codedocs` file is similar to a doxyfile, but only a subset of options are whitelisted, along with some special options unique to CodeDocs. All options are specified in the format `VAR_NAME = value/or/path`, and backslashes can escape newlines to span multiple lines.
 
 These Doxygen options are whitelisted (and possibly others):
+* `ABBREVIATE_BRIEF`
 * `ALIASES`
 * `ALPHABETICAL_INDEX`
 * `ALWAYS_DETAILED_SEC`
@@ -12,21 +13,18 @@ These Doxygen options are whitelisted (and possibly others):
 * `DISABLE_INDEX`
 * `DISTRIBUTE_GROUP_DOC`
 * `EXAMPLE_PATH`
-* `EXAMPLE_PATTERNS`
 * `EXCLUDE`
 * `EXCLUDE_PATTERNS`
 * `EXCLUDE_SYMBOLS`
 * `EXTRACT_LOCAL_CLASSES`
 * `FILE_PATTERNS`
 * `GENERATE_TREEVIEW`
-* `GENERATE_LATEX`
-* `HAVE_DOT` (?)
 * `HIDE_COMPOUND_REFERENCE`
 * `HIDE_SCOPE_NAMES`
 * `HIDE_UNDOC_CLASSES`
 * `HIDE_UNDOC_MEMBERS`
+* `HTML_TIMESTAMP`
 * `INLINE_GROUPED_CLASSES`
-* `INPUT`
 * `INPUT_ENCODING`
 * `INTERNAL_DOCS`
 * `LAYOUT_FILE` (default only)
@@ -34,15 +32,16 @@ These Doxygen options are whitelisted (and possibly others):
 * `PROJECT_BRIEF`
 * `PROJECT_NAME`
 * `PROJECT_NUMBER`
-* `RECURSIVE`
 * `SHORT_NAMES`
 * `SHOW_FILES`
+* `SHOW_INCLUDE_FILES`
 * `SHOW_NAMESPACES`
 * `SORT_BRIEF_DOCS`
 * `SORT_BY_SCOPE_NAME`
 * `SORT_MEMBER_DOCS`
 * `STRICT_PROTO_MATCHING`
 * `TYPEDEF_HIDES_STRUCT`
+* `USE_MDFILE_AS_MAINPAGE`
 * `VERBATIM_HEADERS`
 
 Below are options unique to CodeDocs.
